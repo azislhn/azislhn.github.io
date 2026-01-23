@@ -76,14 +76,14 @@ export default function Contact() {
     label: "Email",
     username: "azizslhn1105@gmail.com",
     note: "For conversations that deserve a bit more context.",
-    isButtonOnly: true, // TANPA href
+    isButtonOnly: true, 
     }),
 
     React.createElement(SocialItem, {
     icon: "mdi:instagram",
     label: "Instagram",
-    username: "instagram.com/azisllhn_",
-    href: "https://www.instagram.com/azisllhn_/",
+    username: "instagram.com/azislhn_",
+    href: "https://www.instagram.com/azislhn_/",
     note: "Casual moments, visuals, and things that catch my attention.",
     }),
 
