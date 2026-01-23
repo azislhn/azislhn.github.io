@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="id" class="h-full">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>azislhn.github.io</title>
+
+    <!-- Tailwind (Play CDN / Browser build) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Iconify CDN (icons via web component) -->
+    <script src="https://code.iconify.design/3/3.1.1/iconify.min.js" defer></script>
+
+    <!-- Theme boot: navy for dark, sky for light -->
+    <script>
+      (function () {
+        const saved = localStorage.getItem("theme"); // "dark" | "light" | null
+        const prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        const theme = saved || (prefersDark ? "dark" : "light");
+        document.documentElement.classList.toggle("dark", theme === "dark");
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+
+    <style>
+      :root {
+        /* Light (sky) */
+        --bg: #e0f2fe;        /* sky-100 */
+        --fg: #0f172a;        /* slate-900 */
+        --card: #f8fafc;      /* slate-50 */
+        --muted: #0369a1;     /* sky-700 */
+        --accent: #0284c7;    /* sky-600 */
+        --border: rgba(15, 23, 42, 0.12);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      html.dark {
+        /* Dark (navy) */
+        --bg: #0b1736;        /* custom navy */
+        --fg: #e5e7eb;        /* gray-200 */
+        --card: #0f214a;      /* navy surface */
+        --muted: #93c5fd;     /* blue-300 */
+        --accent: #60a5fa;    /* blue-400 */
+        --border: rgba(255, 255, 255, 0.14);
+      }
+
+      body {
+        background: var(--bg);
+        color: var(--fg);
+      }
+    </style>
+  </head>
+
+  <body class="min-h-full">
+    <div id="root"></div>
+
+    <!-- React 19+ via UMD (since official UMD removed) -->
+    <script src="https://unpkg.com/umd-react/dist/react.development.js"></script>
+    <script src="https://unpkg.com/umd-react/dist/react-dom.development.js"></script>
+
+    <!-- App entry (native ESM, no bundler) -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

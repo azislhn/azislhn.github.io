@@ -1,32 +1,18 @@
 {
-  "scripts": {
-    "babel": "babel --watch src --out-dir lib"
-  },
-  "dependencies": {
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0"
-  },
-  "devDependencies": {
-    "@babel/cli": "^7.19.3",
-    "@babel/core": "^7.20.5",
-    "@babel/preset-env": "^7.20.2",
-    "@babel/preset-react": "^7.18.6"
-  },
-  "name": "azislhn.github.io",
+  "name": "azislhn-porto",
   "version": "1.0.0",
+  "description": "",
   "main": "index.js",
-  "directories": {
-    "lib": "lib"
+  "scripts": {
+    "dev": "http-server -c-1 -p 5173 .",
+    "start": "http-server -c-1 -p 5173 .",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/azislhn/azislhn.github.io.git"
-  },
+  "keywords": [],
   "author": "",
   "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/azislhn/azislhn.github.io/issues"
-  },
-  "homepage": "https://github.com/azislhn/azislhn.github.io#readme",
-  "description": ""
+  "packageManager": "pnpm@10.28.1",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
 }
