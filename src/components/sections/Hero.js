@@ -35,7 +35,7 @@ export default function Hero() {
 
             // BACKGROUND IMAGE
             React.createElement("img", {
-            src: "/public/assets/bg.jpg",
+            src: "./assets/bg.jpg",
             alt: "",
             className:
                 "absolute inset-0 w-full h-full object-cover",
@@ -52,7 +52,7 @@ export default function Hero() {
 
             // LOGO FOREGROUND
             React.createElement("img", {
-            src: "/public/assets/logo.png",
+            src: "./assets/logo.png",
             alt: "azislhn logo",
             className:
                 "relative z-10 w-20 h-20 object-contain",
