@@ -1,6 +1,13 @@
 // src/data/works.js
 export default [
   {
+    title: "R&R Transportation Services",
+    kind: "Latest | Web Page",
+    href: "https://rrlomboktransport.my.id/",
+    cta: "Visit",
+    thumb: "./assets/thumb_rendy.jpg",
+  },
+  {
     title: "Lens Photography",
     kind: "Web Page",
     href: "https://azislhn.github.io/lens-photography/",
